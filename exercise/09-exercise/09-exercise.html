@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>09-exercise</title>
+  <link rel="stylesheet" href="/exercise/09-exercise/09-exercise.css">
+</head>
+<body>
+    <p class="calculator-text">Amazon Shipping Calculator</p>
+  <input class="js-cost-input" type="number" placeholder="Cost of order" onkeydown="
+    handleCostKeydown(event)
+  ">
+  <button onclick="
+    calculateTotal()
+  ">Calculate</button>
+  <p class="js-total"></p>
+  <br><br><br>
+
+  <input class="js-input" placeholder="Type Here" onkeyup="
+    typeInPage()
+  ">  
+  <p class="js-message"></p>
+  
+  <script src="/exercise/09-exercise/09-exercise.js"></script>
+</body>
+</html>

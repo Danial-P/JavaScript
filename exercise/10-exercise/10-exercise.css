@@ -1,0 +1,31 @@
+body {
+  font-family: Arial;
+}
+
+.uber-button{
+  padding: 12px 20px;
+  margin-right: 20px;
+  border: none;
+  border-radius: 5px;
+  font-weight: bold;
+  cursor: pointer;
+}
+.request-button {
+  background-color: black;
+  color: white;
+}
+.schedule-button {
+  background-color: rgb(230, 230, 230);
+}
+.toggled-button {
+  border: none;
+  padding: 10px 15px;
+  border-radius: 5px;
+  font-size: 15px;
+  margin: 20px 10px;
+  cursor: pointer;
+}
+.is-toggled {
+  background-color: black;
+  color: white;
+}
