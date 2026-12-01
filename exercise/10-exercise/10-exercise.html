@@ -11,15 +11,39 @@
   <button class="schedule-button uber-button">Schedule for later</button>
 
 <br>
-  <button class="js-gaming toggled-button js-check" onclick="
+  <button class="js-gaming toggled-button" onclick="
     gaming('.js-gaming')
   ">Gaming</button>
-  <button class="js-music toggled-button js-check" onclick="
+  <button class="js-music toggled-button" onclick="
     gaming('.js-music')
   ">Music</button>
-  <button class="js-tech toggled-button js-check" onclick="
+  <button class="js-tech toggled-button" onclick="
     gaming('.js-tech')
   ">Tech</button>
+
+  <p>Amazon Shipping Calculator</p>
+  <input class="js-cost-input cost-input" type="number" placeholder="Cost of order" onkeydown="
+    handleCostKeydown(event)
+  ">
+  <button class="calculate-button" onclick="
+    calculateTotal()
+  ">Calculate</button>
+  <p class="js-total"></p>
+  
+
+  <!--
+    <p>Amazon Shipping Calculator</p>
+    <input placeholder="Cost of order" class="js-cost-input cost-input" onkeydown="
+      handleCostKeydown(event);
+    ">
+    <button onclick="
+      calculateTotal();
+    " class="calculate-button">Calculate</button>
+    <p class="js-total-cost"></p>
+    <p class="js-error-message error"></p>
+  -->
+
+
   <script src="/exercise/10-exercise/10-exercise.js"></script>
 </body>
 </html>
