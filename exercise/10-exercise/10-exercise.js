@@ -52,7 +52,7 @@ function totalText(theText) {
     .innerHTML = theText
 }
 
-/* 
+/*
 function handleCostKeydown(event) {
   if (event.key === 'Enter') {
     calculateTotal();
