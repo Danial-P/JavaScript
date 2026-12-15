@@ -258,15 +258,32 @@ function minMax(numbers) {
 
   for (let i = 0; i < numbers.length; i++) {
     const element = numbers[i];
-    if (element === null || ) {
+    if (result.min === null || result.min > element) {
       result.min = element
+    } 
+    if (result.max === null || result.max < element) {
       result.max = element
     }
   }
+  return result;
 }
+console.log(minMax([]));
 
 
+function countWords(words) {
+  const count = {}
 
+  for (let i = 0; i < words.length; i++) {
+    const element = words[i];
+    if (count[element]) {
+      count[element] ++
+    } else {
+      count[element] = 1
+    }
+  }
+  return count;
+}
+console.log(countWords(['apple', 'grape', 'apple']));
 
 
 
