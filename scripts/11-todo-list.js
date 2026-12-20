@@ -5,14 +5,15 @@ function renderTodoList() {
   let todoListHTML = '';
 
   for (let i = 0; i < todoList.length; i++) {
-    const element = todoList[i];
+    // const name = todoList[i].name
+    // const todoDate = todoList[i].todoDate
+    const {name, todoDate} = todoList[i]
     const html = `
-    <p>${element}
+    <div>${name}</div>
+    <div>${todoDate}</div>
     <button onclick="
-    todoList.splice(${i}, 1)
-    renderTodoList()
-    ">Delete</button>
-    </p>
+      deleteTodo()
+      ">Delete</button>
     `;
     todoListHTML += html
   }
@@ -21,13 +22,29 @@ function renderTodoList() {
     .innerHTML = todoListHTML;
   
 }
+
+function deleteTodo(index) {
+  todoList.splice(index, 1)
+  renderTodoList()
+}
 function addTodo() {
   const inputElement = document.querySelector
     ('.js-todo-input') 
   const name = inputElement.value
-  todoList.push(name)
-  inputElement.value = ''
+
+  const todoDateElement = document.querySelector
+    ('.js-todo-due-date')
+  const todoDate = todoDateElement.value  
+
+  todoList.push({
+    // name : name,
+    // todoDate: todoDate
+    name,
+    todoDate})
+    
   renderTodoList()
+  inputElement.value = ''
+  todoDateElement.value = ''
 }
 
 document.body.addEventListener('keydown', function handleKeyDown(event) {

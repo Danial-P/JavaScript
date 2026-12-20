@@ -1,0 +1,36 @@
+body {
+  font-family: Arial;
+}
+.todo-list-title{
+  margin-top: 50px;
+}
+.todo-list,
+.todo-input {
+  display: grid;
+  grid-template-columns: 200px 150px 100px;
+  column-gap: 10px;
+  align-items: center;
+  row-gap: 10px;
+}
+.todo-input {
+  margin-bottom: 10px;
+}
+.name-input,
+.date-input {
+  font-size: 15px;
+  padding: 6px;
+}
+.add-todo-button {
+  background-color: green;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+
+
+
+
+
