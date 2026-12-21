@@ -13,7 +13,7 @@ function renderTodoList() {
     <div>${todoDate}</div>
     <button onclick="
       deleteTodo()
-      ">Delete</button>
+      " class="delete-todo-butten">Delete</button>
     `;
     todoListHTML += html
   }

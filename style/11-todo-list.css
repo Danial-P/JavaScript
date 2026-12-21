@@ -13,8 +13,10 @@ body {
   row-gap: 10px;
 }
 .todo-input {
+  align-items: stretch;
   margin-bottom: 10px;
 }
+
 .name-input,
 .date-input {
   font-size: 15px;
@@ -22,11 +24,18 @@ body {
 }
 .add-todo-button {
   background-color: green;
+}
+.delete-todo-butten {
+  background-color: darkred;
+}
+.add-todo-button,
+.delete-todo-butten {
   color: white;
   border: none;
   padding: 10px 15px;
   font-size: 15px;
   cursor: pointer;
+
 }
 
 
