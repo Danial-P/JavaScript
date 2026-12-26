@@ -1,5 +1,5 @@
-const todoList = [];
-// renderTodoList()
+const todoList = JSON.parse(localStorage.getItem('list')) || [];
+renderTodoList()
 
 function renderTodoList() {
   let todoListHTML = '';
@@ -8,6 +8,7 @@ function renderTodoList() {
     // const name = todoList[i].name
     // const todoDate = todoList[i].todoDate
     const {name, todoDate} = todoList[i]
+    localStorage.setItem('list', JSON.stringify(todoList))
     const html = `
     <div>${name}</div>
     <div>${todoDate}</div>
@@ -25,6 +26,7 @@ function renderTodoList() {
 
 function deleteTodo(index) {
   todoList.splice(index, 1)
+  localStorage.removeItem('list')
   renderTodoList()
 }
 function addTodo() {

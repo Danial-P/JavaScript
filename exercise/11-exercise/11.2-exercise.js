@@ -70,5 +70,14 @@ function findIndex2(array, word) {
 }
 
 function unique(array) {
-  findIndex2(array)
+  const nonDuplicates = []
+  for (let i = 0; i < array.length; i++) {
+    const element = array[i];
+    if (findIndex2(nonDuplicates, element) === -1) {
+      nonDuplicates.push(element)
+    }  
+  }
+  return nonDuplicates;
 }
+console.log(unique(colors));
+console.log(unique(['red', 'green', 'green', 'red']));
